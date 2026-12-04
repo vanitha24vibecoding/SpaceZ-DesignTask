@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-04T10:00:00Z"
+ },
+ "title": "Spacez \u2013 Home, Search & AI Assistant Redesign",
+ "launch": {
+  "view": "focused",
+  "file": "CaseStudy.dc.html"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1 \u00b7 Home",
+   "is_interactive": true
+  },
+  "Search.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "2 \u00b7 Search interaction",
+   "is_interactive": true
+  },
+  "Assistant.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "3a \u00b7 AI assistant start",
+   "is_interactive": true
+  },
+  "Results.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "4 \u00b7 AI search results",
+   "is_interactive": true
+  },
+  "CaseStudy.dc.html": {
+   "x": 0,
+   "y": 1000,
+   "w": 1440,
+   "h": 3040,
+   "title": "Case study",
+   "expand": "fill"
+  },
+  "Prototype.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Clickable prototype",
+   "is_interactive": true
+  },
+  "Demo.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 620,
+   "h": 550,
+   "title": "Auto demo",
+   "is_interactive": true
+  },
+  "Chat.dc.html": {
+   "x": 3090,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "3b \u00b7 AI chat",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Search.dc.html",
+  "Assistant.dc.html",
+  "Chat.dc.html",
+  "Results.dc.html",
+  "Prototype.dc.html",
+  "Demo.dc.html",
+  "CaseStudy.dc.html"
+ ],
+ "notes": {
+  "t": {
+   "x": 0,
+   "y": -260,
+   "text": "Spacez redesign: from Home to booking",
+   "kind": "title1",
+   "maxW": 1840
+  }
+ },
+ "designSystems": []
+}
